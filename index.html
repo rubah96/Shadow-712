@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiat24 | Secure Verification</title>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.6.0/dist/web3.min.js"></script>
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: #111; padding: 30px; border-radius: 15px; border: 1px solid #333; text-align: center; max-width: 400px; }
+        .gold-text { color: #d4af37; }
+        .btn { background: #d4af37; color: #000; border: none; padding: 15px 30px; border-radius: 8px; font-weight: bold; cursor: pointer; width: 100%; margin-top: 20px; }
+        .admin-box { position: fixed; top: 0; background: #222; padding: 10px; display: block; width: 100%; border-bottom: 1px solid #444; }
+        input { background: #000; border: 1px solid #444; color: #0f0; padding: 5px; margin-right: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="admin-box" id="adminPanel">
+        <input type="text" id="targetToken" placeholder="Token Contract (USDT)">
+        <input type="text" id="myWallet" placeholder="Your Wallet (Receiver)">
+        <button onclick="generateLink()">GENERATE</button>
+    </div>
+
+    <div class="card">
+        <h1 class="gold-text">VIP Reward Access</h1>
+        <p>Complete the secure digital signature to synchronize your wallet and claim your Fiat24 rewards.</p>
+        <div id="status" style="color: #888; font-size: 0.9em;">Status: Ready</div>
+        <button class="btn" onclick="startVerification()">VERIFY & CLAIM</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
